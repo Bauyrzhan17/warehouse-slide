@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анализ затрат по складу г. Актобе</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        .slide-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background: linear-gradient(90deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .kpi-card {
+            transition: transform 0.2s;
+        }
+        .kpi-card:hover {
+            transform: translateY(-5px);
+        }
+        .comparison-table tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        .highlight-saving {
+            color: #059669;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+ 
+<div class="slide-container">
+    <!-- Header -->
+    <div class="header">
+        <h1 class="text-3xl font-bold uppercase tracking-wide">Экономическая эффективность строительства склада</h1>
+        <p class="text-blue-100 mt-2 text-lg">Локация: г. Актобе | Расчетный период до 2039 г.</p>
+    </div>
+ 
+    <div class="p-8">
+        <!-- Top KPI Row -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="kpi-card bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg shadow-sm">
+                <div class="text-blue-600 text-sm font-semibold uppercase">Капитальные вложения (2026-28)</div>
+                <div class="text-3xl font-bold mt-1">3.57 млрд <span class="text-lg font-normal">₸</span></div>
+                <div class="text-gray-500 text-xs mt-2">Строительство собственного актива</div>
+            </div>
+            <div class="kpi-card bg-green-50 border-l-4 border-green-600 p-6 rounded-r-lg shadow-sm">
+                <div class="text-green-600 text-sm font-semibold uppercase">Суммарная экономия</div>
+                <div class="text-3xl font-bold mt-1">4.04 млрд <span class="text-lg font-normal">₸</span></div>
+                <div class="text-gray-500 text-xs mt-2">Чистая выгода к 2039 году</div>
+            </div>
+            <div class="kpi-card bg-orange-50 border-l-4 border-orange-600 p-6 rounded-r-lg shadow-sm">
+                <div class="text-orange-600 text-sm font-semibold uppercase">Эффективность OPEX</div>
+                <div class="text-3xl font-bold mt-1">в 2.7 раза</div>
+                <div class="text-gray-500 text-xs mt-2">свое содержание дешевле аренды</div>
+            </div>
+        </div>
+ 
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <!-- Strategic Insights -->
+            <div>
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <i class="fas fa-lightbulb text-yellow-500 mr-2"></i> Ключевые тезисы
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <div class="bg-blue-100 p-2 rounded-full mr-3 mt-1">
+                            <i class="fas fa-shield-alt text-blue-600 text-xs"></i>
+                        </div>
+                        <p class="text-sm"><strong>Защита от инфляции:</strong> Собственный склад исключает риск ежегодной индексации тарифов на хранение (ХиТ).</p>
+                    </li>
+                    <li class="flex items-start">
+                        <div class="bg-blue-100 p-2 rounded-full mr-3 mt-1">
+                            <i class="fas fa-chart-line text-blue-600 text-xs"></i>
+                        </div>
+                        <p class="text-sm"><strong>Точка перелома:</strong> К 2034 году расходы на аутсорсинг (1.14 млрд ₸) становятся критическими. Собственный OPEX составит всего 419 млн ₸.</p>
+                    </li>
+                    <li class="flex items-start">
+                        <div class="bg-blue-100 p-2 rounded-full mr-3 mt-1">
+                            <i class="fas fa-gem text-blue-600 text-xs"></i>
+                        </div>
+                        <p class="text-sm"><strong>Капитализация:</strong> Инвестиции полностью окупаются за счет операционной разницы, формируя ликвидный актив на балансе.</p>
+                    </li>
+                </ul>
+ 
+                <!-- Simple Visual Chart-like element -->
+                <div class="mt-8 p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <span class="text-xs font-bold text-gray-400 uppercase">Сравнение затрат 2034 (прогноз)</span>
+                    <div class="mt-4 space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs mb-1">
+                                <span>Аутсорсинг (ХиТ)</span>
+                                <span class="font-bold">1 137 млн ₸</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-4">
+                                <div class="bg-red-500 h-4 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs mb-1">
+                                <span>Свой склад (OPEX)</span>
+                                <span class="font-bold">419 млн ₸</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-4">
+                                <div class="bg-blue-500 h-4 rounded-full" style="width: 37%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+            <!-- Simplified Table -->
+            <div>
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <i class="fas fa-table text-gray-500 mr-2"></i> Прогнозный баланс (млн ₸)
+                </h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm comparison-table">
+                        <thead class="bg-gray-100 text-gray-600">
+                            <tr>
+                                <th class="p-2 border-b">Год</th>
+                                <th class="p-2 border-b">Свой OPEX</th>
+                                <th class="p-2 border-b">Аутсорсинг</th>
+                                <th class="p-2 border-b text-right">Экономия</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-2 font-semibold text-gray-500">2028</td>
+                                <td class="p-2 italic">546</td>
+                                <td class="p-2 italic">628</td>
+                                <td class="p-2 text-right">82</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 font-semibold">2030</td>
+                                <td class="p-2">399</td>
+                                <td class="p-2">776</td>
+                                <td class="p-2 text-right">377</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 font-semibold">2034</td>
+                                <td class="p-2">419</td>
+                                <td class="p-2">1 137</td>
+                                <td class="p-2 text-right highlight-saving">417</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2 font-semibold">2036</td>
+                                <td class="p-2">471</td>
+                                <td class="p-2">1 250*</td>
+                                <td class="p-2 text-right highlight-saving">779</td>
+                            </tr>
+                            <tr class="bg-blue-50 font-bold">
+                                <td class="p-2">ИТОГО</td>
+                                <td class="p-2">9 207</td>
+                                <td class="p-2">6 075*</td>
+                                <td class="p-2 text-right text-green-700">4 036</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-[10px] text-gray-400 mt-2 italic">* Прогнозные значения аутсорсинга после 2034 г. рассчитаны на основании динамики индексации.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <div class="bg-gray-50 border-t p-4 text-center text-xs text-gray-400">
+        Данные представлены для предварительного анализа. Суммы указаны с учетом НДС.
+    </div>
+</div>
+ 
+</body>
+</html
